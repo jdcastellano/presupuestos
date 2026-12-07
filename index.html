@@ -32,6 +32,7 @@ button{cursor:pointer;border-radius:12px;min-height:44px;padding:0 16px;font-wei
 .pri{background:var(--acc);color:#fff;border-color:var(--acc)}.ibtn{background:var(--acc);color:#fff;border-color:var(--acc);min-height:38px}
 input,select,textarea{width:100%;font-size:16px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--card);min-height:44px}
 textarea{min-height:64px;resize:vertical}
+input[type=date]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;padding:9px 8px;font-size:15px;text-align:left}input[type=date]::-webkit-date-and-time-value{text-align:left;margin:0}input[type=date]::-webkit-calendar-picker-indicator{margin-left:2px;padding:0}
 input[type=checkbox]{width:22px;min-height:22px;height:22px;flex:none;accent-color:var(--acc)}
 label{display:block;font-size:14px;color:var(--mut);margin:8px 0 4px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
@@ -296,7 +297,7 @@ function renderEditor(){
  $("#app").innerHTML=`
  <div class="card"><h2><span class="n">1</span>Datos del presupuesto${P.id?` <small class="note">(guardado)</small>`:""}</h2>
  <div class="g">${fld("experto","Experto","w3")}${fld("cliente","Nombre de cliente / Razón social","w2")}${fld("tel","Teléfono","","tel")}
- ${fld("dir","Dirección","w2")}${fld("pob","Población")}${fld("dni","DNI / CIF")}${fld("fecha","Fecha","","date")}${fld("valida","Promoción válida hasta","","date")}</div>
+ ${fld("dir","Dirección","w2")}${fld("pob","Población")}${fld("dni","DNI / CIF")}${fld("fecha","Fecha","","date")}${fld("valida","Válida hasta","","date")}</div>
  <p class="q">Tipo de instalación</p>${seg("tipo",[["Residencial","Residencial"],["Negocio","Negocio"]],P.tipo)}
  <p class="q">Precios</p>${seg("iva",[["incl","IVA incluido"],["mas","+ IVA (sin IVA)"]],P.iva)}</div>
 
